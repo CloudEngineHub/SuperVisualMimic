@@ -1,0 +1,88 @@
+# What `svm download` fetches. Every file is checked against its size and
+# SHA-256 before it is unpacked.
+#
+#   file      name of the archive
+#   sources   where it is, tried in order: an https URL or "gdrive:<file id>"
+#   member    directory inside the archive that holds the files (optional)
+#   to        where its contents go, relative to the repository (or SVM_HOME)
+#   default   fetched by a plain `svm download`
+#   group     a name that selects several entries at once
+#
+# To host the files elsewhere, put the new address first in `sources`. With
+# SVM_ASSET_MIRROR=<directory or URL>, <mirror>/<file> is tried before them.
+
+[parkour16]
+summary = "clips of sixteen obstacle kinds, alone and in courses: 1,322 to train on, 296 held out"
+default = true
+file = "php_stage6_split.tar.gz"
+size = 293734586
+sha256 = "bc1a738c4a164187038f400fea892141968278c6a118b98b5b646b41d11d311a"
+sources = ["gdrive:1DFBm5taXcQyBn6R5_Ge33l2pRFoOOAGX"]
+member = "php_stage6_split"
+to = "data/parkour16"
+
+[php5]
+summary = "clips of PHP's five released bundles: 266 to train on, 30 held out"
+default = true
+file = "php_g1_npz_split.tar.gz"
+size = 42417827
+sha256 = "1290bfd348ee44b45583a41389081f2e6526b3299ee09771e511a8efddc59b14"
+sources = ["gdrive:19YmOzCZQ6fQh0ur6YJIdO3pzswO4Sc2Y"]
+member = "php_g1_npz_split"
+to = "data/php5"
+
+# --- Perceptive Humanoid Parkour (PHP), from its own release. Only the PHP
+# --- baselines need these.
+
+[php-student]
+summary = "PHP's released depth student, for `svm baseline php-student`"
+file = "php-student-v1.tar.gz"
+size = 12732802
+sha256 = "e772504b0b54035e401bcbb752f4f19b6c74f560561c8369e28b9f77c5e6ae5c"
+sources = ["https://github.com/amazon-far/php_parkour/releases/download/student-assets-v1/php-student-v1.tar.gz"]
+to = "external/php_student"
+
+[php-motions-locomotion]
+summary = "PHP's locomotion bundle, as released (100 motions)"
+group = "php-bundles"
+file = "php-motions-locomotion-v1.tar.gz"
+size = 118303924
+sha256 = "2397220209b5ce32cd886340f5b12f62821f17e40bff0d2958b1a70295a08dcf"
+sources = ["https://github.com/amazon-far/php_parkour/releases/download/training-motion-examples-v1/php-motions-locomotion-v1.tar.gz"]
+to = "data/php_bundles/motions-locomotion"
+
+[php-motions-low-step]
+summary = "PHP's low-speed step bundle (56 motions)"
+group = "php-bundles"
+file = "php-motions-low-step-v1.tar.gz"
+size = 41817697
+sha256 = "1f63ee82004d6e705d64b293a9ff6988304ea757394d309209eeabb1b5ee8809"
+sources = ["https://github.com/amazon-far/php_parkour/releases/download/training-motion-examples-v1/php-motions-low-step-v1.tar.gz"]
+to = "data/php_bundles/motions-low-step"
+
+[php-motions-high-step]
+summary = "PHP's high-speed step bundle (60 motions)"
+group = "php-bundles"
+file = "php-motions-high-step-v1.tar.gz"
+size = 44821246
+sha256 = "c4cf035cf2a81336a42277584ef65ee16044f9c5f9d921b08e84c1adaab7381d"
+sources = ["https://github.com/amazon-far/php_parkour/releases/download/training-motion-examples-v1/php-motions-high-step-v1.tar.gz"]
+to = "data/php_bundles/motions-high-step"
+
+[php-motions-low-climb-76]
+summary = "PHP's low-speed 76 cm climb bundle (40 motions)"
+group = "php-bundles"
+file = "php-motions-low-climb-76-v1.tar.gz"
+size = 57352434
+sha256 = "1d94450645e5f6ae457c65425bd06b56851ca3793b1e2d9fdd80bba4821e533a"
+sources = ["https://github.com/amazon-far/php_parkour/releases/download/training-motion-examples-v1/php-motions-low-climb-76-v1.tar.gz"]
+to = "data/php_bundles/motions-low-climb-76"
+
+[php-motions-high-climb-76]
+summary = "PHP's high-speed 76 cm climb bundle (40 motions)"
+group = "php-bundles"
+file = "php-motions-high-climb-76-v1.tar.gz"
+size = 44443617
+sha256 = "045b7ef2ce2231fc8a27aaba16e86d67bb43435d40754df4e0f1ad02ad6e6e05"
+sources = ["https://github.com/amazon-far/php_parkour/releases/download/training-motion-examples-v1/php-motions-high-climb-76-v1.tar.gz"]
+to = "data/php_bundles/motions-high-climb-76"

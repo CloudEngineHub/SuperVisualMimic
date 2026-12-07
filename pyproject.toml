@@ -1,0 +1,63 @@
+[build-system]
+requires = ["uv_build>=0.8.19,<0.9.0"]
+build-backend = "uv_build"
+
+[project]
+name = "supervisualmimic"
+version = "0.1.0"
+description = "Super Visual Mimic: perceptive whole-body humanoid control, learned in hours through a terrain-aware world model."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "mjlab",
+    "viser>=1.0.24",
+    # Runs an exported policy outside the training code: plain MuJoCo, the
+    # rehearsal of the robot's controller, PHP's released student.
+    "onnxruntime>=1.20",
+    # Fetches the clips and the trained checkpoint (see assets.toml).
+    "gdown>=5.2",
+]
+
+[project.scripts]
+svm = "supervisualmimic.cli:main"
+supervisualmimic = "supervisualmimic.cli:main"
+
+[tool.uv.sources]
+# mjlab_research at the commit this code is developed against. To work on a
+# checkout of it next to this repository instead, replace the line by
+#   mjlab = { path = "../mjlab_research", editable = true }
+mjlab = { git = "https://github.com/HybridRobotics/mjlab_research.git", rev = "dd51a9fcc98791a2f0b018b3c7f71a3eefd5ecdd" }
+
+[tool.uv]
+# mjviser 0.0.17 moved to mujoco-core 4, whose files land in the same directory
+# as those of the mujoco 3.16 that mjlab needs: installed together, one
+# overwrites part of the other and "import mujoco" may fail.
+constraint-dependencies = ["mjviser==0.0.16"]
+
+[tool.ruff]
+src = ["src"]
+indent-width = 2
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B"]
+ignore = ["B011"]
+
+[tool.pyright]
+pythonVersion = "3.13"
+venvPath = "."
+venv = ".venv"
+include = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "robot/tests"]
+
+[dependency-groups]
+dev = [
+    "ipdb>=0.13.13",
+    "pre-commit>=4.2.0",
+    "pyright>=1.1.408",
+    "pytest>=9.0.2",
+    "ruff>=0.14.10",
+]

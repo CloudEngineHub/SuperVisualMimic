@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[codz]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.env
+
+# What `svm download` and the PHP baseline fetch
+/data/
+/external/
+/downloads/
+
+# What runs write
+logs/
+wandb/
+artifacts/
+/deploy/
+*.log
+
+# Editors
+.idea/
+.vscode/
