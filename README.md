@@ -12,7 +12,10 @@ arXiv (coming soon) ·
 
 <p align="center">
   <a href="https://supervisualmimic.github.io/#vision">
-    <img src="docs/media/parkour.gif" width="100%" alt="A simulated Unitree G1 jumps two gaps, climbs a 1.34 m wall, and rolls to its feet. Blue rays show the depth camera's field of view.">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/media/parkour-dark.gif">
+      <img src="docs/media/parkour.gif" width="100%" alt="A simulated Unitree G1 jumps two gaps, climbs a 1.34 m wall, and rolls to its feet. Blue rays show the depth camera's field of view.">
+    </picture>
   </a>
 </p>
 
