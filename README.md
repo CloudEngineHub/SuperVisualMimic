@@ -53,9 +53,12 @@ We averaged three runs per training set on one NVIDIA RTX PRO 6000 Blackwell
 
 <p align="center">
   <a href="https://supervisualmimic.github.io/#demo">
-    <img src="docs/media/web-demo.gif" width="520" alt="A user steers the G1 over a box in the browser simulator."><br>
-    <strong>Try the G1 in your browser →</strong>
-  </a><br>
+    <img src="docs/media/web-demo.gif" width="520" alt="A user steers the G1 over a box in the browser simulator.">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://supervisualmimic.github.io/#demo"><strong>Try the G1 in your browser →</strong></a><br>
   Steer the robot or build your own course. No installation required.
 </p>
 
