@@ -1,14 +1,20 @@
-# SuperVisualMimic
+<h1 align="center">SuperVisualMimic</h1>
 
-**Learning Perceptive Humanoid Control in&nbsp;Hours**
+<p align="center">
+  <strong>Learning Perceptive Humanoid Control in&nbsp;Hours</strong>
+</p>
 
-Yilang&nbsp;Liu\*, Haoxiang&nbsp;You\*, Xihang&nbsp;Xu, Eric&nbsp;Yang&nbsp;Yu,
-Yandong&nbsp;Ji, Songyuan&nbsp;Zhang, Chuchu&nbsp;Fan, Ian&nbsp;Abraham<br>
-<sub>\* Equal contribution</sub>
+<p align="center">
+  Yilang&nbsp;Liu<sup>*</sup>, Haoxiang&nbsp;You<sup>*</sup>, Xihang&nbsp;Xu, Eric&nbsp;Yang&nbsp;Yu,
+  Yandong&nbsp;Ji, Songyuan&nbsp;Zhang, Chuchu&nbsp;Fan, Ian&nbsp;Abraham<br>
+  <sub>* Equal contribution</sub>
+</p>
 
-[Project page](https://supervisualmimic.github.io/) ·
-arXiv (coming soon) ·
-[Live demo](https://supervisualmimic.github.io/#demo)
+<p align="center">
+  <a href="https://supervisualmimic.github.io/">Project page</a> ·
+  <a href="https://supervisualmimic.github.io/#demo">Live demo</a> ·
+  arXiv (coming soon)
+</p>
 
 <p align="center">
   <a href="https://supervisualmimic.github.io/#vision">
@@ -19,40 +25,14 @@ arXiv (coming soon) ·
   </a>
 </p>
 
-## Overview
+In simulation, the Unitree G1 uses **one depth-based policy** to jump gaps, climb walls, and roll to its feet.
 
-SuperVisualMimic trains a **depth-based parkour policy** for the Unitree G1.
-Training from scratch on one GPU takes **under 7 hours** for all 16
-obstacle types or **under 2 hours** for the
-[Perceptive Humanoid Parkour (PHP)](https://github.com/amazon-far/php_parkour) skill set.
+Training from scratch on a single GPU takes **under 7 hours** for all 16 obstacle types or
+**under 2 hours** for the [Perceptive Humanoid Parkour (PHP)](https://github.com/amazon-far/php_parkour) skill set.
 
-1. **During training**, the visual policy and a motion tracker share a motor
-   decoder. Both learn to follow reference motions in a world model that
-   predicts how the robot moves over terrain.
-2. **On the course**, the policy uses only an **87 × 58 depth image** from
-   the onboard camera, proprioception, and a direction command.
+[Demo](#try-the-demo) · [Training](#training) · [Baselines](#baselines) · [Hardware](#hardware)
 
-## Get started
-
-Use Linux with an NVIDIA GPU and a recent driver. The installer sets up
-`uv`, creates the Python environment, and downloads both [motion datasets](docs/DATA.md).
-
-```bash
-git clone https://github.com/SuperVisualMimic/SuperVisualMimic.git
-cd SuperVisualMimic
-./install.sh
-```
-
-| Run | What you train | Mean time |
-| --- | --- | --- |
-| [Parkour16](#parkour16) | One policy for all 16 obstacle types | 6.9 hours |
-| [PHP5](#php5) | One policy on five PHP motion bundles | 1.6 hours |
-| [Baselines](#baselines) | Tracker, distillation, PPO, or PHP | [Results](baselines/README.md) |
-
-We averaged three runs per training set on one NVIDIA RTX PRO 6000 Blackwell
-(96 GB) with 4,096 parallel environments.
-
-## 🏃 Try the demo
+## Try the demo
 
 <p align="center">
   <a href="https://supervisualmimic.github.io/#demo">
@@ -66,6 +46,30 @@ We averaged three runs per training set on one NVIDIA RTX PRO 6000 Blackwell
 </p>
 
 ## Training
+
+### Installation
+
+Use Linux with an NVIDIA GPU and a recent driver. The installer sets up
+`uv`, creates the Python environment, and downloads both [motion datasets](docs/DATA.md).
+
+```bash
+git clone https://github.com/SuperVisualMimic/SuperVisualMimic.git
+cd SuperVisualMimic
+./install.sh
+```
+
+### Choose a training set
+
+Train SuperVisualMimic on all 16 obstacle types with **Parkour16**, or choose
+**PHP5** for a shorter run on five PHP motion bundles.
+
+| Run | Iteration | Mean time |
+| --- | ---: | ---: |
+| [Parkour16](#parkour16) | 90,000 | 6.9 h |
+| [PHP5](#php5) | 20,000 | 1.6 h |
+
+We measured time to the listed checkpoint over three runs per training set on
+one NVIDIA RTX PRO 6000 Blackwell (96 GB) with 4,096 parallel environments.
 
 ### Parkour16
 
@@ -88,6 +92,8 @@ For 24–32 GB GPUs, add `--num-envs 2048` and `--runner.policy.batch-size 2048`
 to either command. These settings change training time and performance.
 
 ## Baselines
+
+See the [baseline guide](baselines/README.md) for configurations and results.
 
 ### Motion tracking and distillation
 
@@ -122,14 +128,19 @@ uv run svm baseline ppo
 uv run svm baseline wm-ppo
 ```
 
-### Perceptive Humanoid Parkour
+### PHP baseline
 
-Train [five teachers and one student](baselines/php/README.md) using the mjlab port of PHP.
+This runs [PHP’s training method](baselines/php/README.md) on the same clips as PHP5.
+It trains five teachers, then distills them into one student.
 
 ```bash
 baselines/php/setup.sh
 baselines/php/train.sh all
 ```
+
+## Hardware
+
+Both demos show simulated parkour. Results on the physical Unitree G1 are **coming soon**.
 
 ## Acknowledgments
 
