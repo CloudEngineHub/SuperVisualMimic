@@ -5,8 +5,14 @@
 </p>
 
 <p align="center">
-  Yilang&nbsp;Liu<sup>*</sup>, Haoxiang&nbsp;You<sup>*</sup>, Xihang&nbsp;Xu, Eric&nbsp;Yang&nbsp;Yu,
-  Yandong&nbsp;Ji, Songyuan&nbsp;Zhang, Chuchu&nbsp;Fan, Ian&nbsp;Abraham<br>
+  <a href="https://yilangliu.github.io/">Yilang&nbsp;Liu</a><sup>*</sup>,
+  <a href="https://haoxiangyou.github.io">Haoxiang&nbsp;You</a><sup>*</sup>,
+  <a href="https://xihangyu630.github.io">Xihang&nbsp;Xu</a>,
+  <a href="https://ericyangyu.github.io">Eric&nbsp;Yang&nbsp;Yu</a>,
+  <a href="https://yandongji.github.io">Yandong&nbsp;Ji</a>,
+  <a href="https://syzhang092218-source.github.io">Songyuan&nbsp;Zhang</a>,
+  <a href="https://chuchu.mit.edu">Chuchu&nbsp;Fan</a>,
+  <a href="https://profiles.sydney.edu.au/ian.abraham">Ian&nbsp;Abraham</a><br>
   <sub>* Equal contribution</sub>
 </p>
 
