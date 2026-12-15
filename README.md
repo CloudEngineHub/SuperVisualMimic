@@ -19,7 +19,7 @@
 <p align="center">
   <a href="https://supervisualmimic.github.io/">Project page</a> ·
   <a href="https://supervisualmimic.github.io/#demo">Live demo</a> ·
-  arXiv (coming soon)
+  <a href="docs/paper/SuperVisualMimic.pdf">Paper</a>
 </p>
 
 <p align="center">
