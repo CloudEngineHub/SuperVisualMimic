@@ -9,8 +9,10 @@
   <a href="https://haoxiangyou.github.io">Haoxiang&nbsp;You</a><sup>*</sup>,
   <a href="https://xihangyu630.github.io">Xihang&nbsp;Yu</a>,
   <a href="https://ericyangyu.github.io">Eric&nbsp;Yang&nbsp;Yu</a>,
-  <a href="https://yandongji.github.io">Yandong&nbsp;Ji</a>,
+  <a href="https://yandongji.github.io">Yandong&nbsp;Ji</a>,<br>
   <a href="https://syzhang092218-source.github.io">Songyuan&nbsp;Zhang</a>,
+  <a href="https://jy-him4u.github.io/jaeyoun/">Jaeyoun&nbsp;Choi</a>,
+  <a href="https://citp.princeton.edu/people/zeyu-shen">Zeyu&nbsp;Shen</a>,
   <a href="https://chuchu.mit.edu">Chuchu&nbsp;Fan</a>,
   <a href="https://profiles.sydney.edu.au/ian.abraham">Ian&nbsp;Abraham</a><br>
   <sub>* Equal contribution</sub>
