@@ -17,9 +17,11 @@
 </p>
 
 <p align="center">
-  <a href="https://supervisualmimic.github.io/">Project page</a> ·
-  <a href="https://supervisualmimic.github.io/#demo">Live demo</a> ·
-  <a href="docs/paper/SuperVisualMimic.pdf">Paper</a>
+  <a href="https://supervisualmimic.github.io/"><img src="docs/media/button-project-page.svg" height="36" alt="Project page"></a>
+  &nbsp;
+  <a href="https://supervisualmimic.github.io/#demo"><img src="docs/media/button-live-demo.svg" height="36" alt="Live demo"></a>
+  &nbsp;
+  <a href="https://arxiv.org/abs/2612.23596"><img src="docs/media/button-arxiv.svg" height="36" alt="arXiv"></a>
 </p>
 
 <p align="center">

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="36" viewBox="0 0 150 36" role="img" aria-label="Project page">
+  <title>Project page</title>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff9a3d"/>
+      <stop offset=".4" stop-color="#ff5f7e"/>
+      <stop offset=".72" stop-color="#b56cff"/>
+      <stop offset="1" stop-color="#4aa3ff"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="149" height="35" rx="17.5" fill="#1d1d1f" stroke="#48484a"/>
+  <path fill="url(#g)" transform="translate(14 9.84) scale(.583)" d="M0 20 14 2h6L6 20zM8 26 27 2h6L14 26zM20 26l12-15 3 5-8 10z"/>
+  <text x="43" y="23.3" fill="#f5f5f7" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" textLength="91">Project page</text>
+</svg>
