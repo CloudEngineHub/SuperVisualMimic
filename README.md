@@ -7,8 +7,8 @@
 <p align="center">
   <a href="https://yilangliu.github.io/">Yilang&nbsp;Liu</a><sup>*</sup>,
   <a href="https://haoxiangyou.github.io">Haoxiang&nbsp;You</a><sup>*</sup>,
-  <a href="https://xihangyu630.github.io">Xihang&nbsp;Yu</a>,
-  <a href="https://ericyangyu.github.io">Eric&nbsp;Yang&nbsp;Yu</a>,
+  <a href="https://xihangyu630.github.io">Xihang&nbsp;Yu</a><sup>*</sup>,
+  <a href="https://ericyangyu.github.io">Eric&nbsp;Yang&nbsp;Yu</a><sup>*</sup>,
   <a href="https://yandongji.github.io">Yandong&nbsp;Ji</a>,<br>
   <a href="https://syzhang092218-source.github.io">Songyuan&nbsp;Zhang</a>,
   <a href="https://jy-him4u.github.io/jaeyoun/">Jaeyoun&nbsp;Choi</a>,
