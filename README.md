@@ -13,6 +13,7 @@
   <a href="https://syzhang092218-source.github.io">Songyuan&nbsp;Zhang</a>,
   <a href="https://jy-him4u.github.io/jaeyoun/">Jaeyoun&nbsp;Choi</a>,
   <a href="https://citp.princeton.edu/people/zeyu-shen">Zeyu&nbsp;Shen</a>,
+  <a href="https://aeroastro.mit.edu/people/luca-carlone/">Luca&nbsp;Carlone</a>,
   <a href="https://chuchu.mit.edu">Chuchu&nbsp;Fan</a>,
   <a href="https://profiles.sydney.edu.au/ian.abraham">Ian&nbsp;Abraham</a><br>
   <sub>* Equal contribution</sub>
