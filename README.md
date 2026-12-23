@@ -36,9 +36,11 @@
   </a>
 </p>
 
-In simulation, the Unitree G1 uses **one depth-based policy** to jump gaps, climb walls, and roll to its feet.
+SuperVisualMimic trains depth-based perceptive humanoid control from scratch on a single GPU.
+With **one policy**, the Unitree G1 learns to jump gaps, climb walls, and roll to its feet,
+choosing each skill on its own from the terrain ahead and the user's command.
 
-Training from scratch on a single GPU takes **under 7 hours** for all 16 obstacle types or
+Training takes **under 7 hours** for all 16 obstacle types or
 **under 2 hours** for the [Perceptive Humanoid Parkour (PHP)](https://github.com/amazon-far/php_parkour) skill set.
 
 [Demo](#try-the-demo) · [Training](#training) · [Baselines](#baselines) · [Hardware](#hardware)
@@ -151,7 +153,32 @@ baselines/php/train.sh all
 
 ## Hardware
 
-Both demos show simulated parkour. Results on the physical Unitree G1 are **coming soon**.
+SuperVisualMimic policies run on a physical Unitree G1 using onboard depth and proprioception. Below are some examples.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://supervisualmimic.github.io/#hardware"><img src="docs/media/hardware-dash.gif" width="100%" alt="A Unitree G1 runs up to a box in a lab, vaults over it, and lands on its feet."></a><br>
+      <strong>Dash vault</strong> · 50.8 cm box
+    </td>
+    <td align="center" width="50%">
+      <a href="https://supervisualmimic.github.io/#hardware"><img src="docs/media/hardware-gap.gif" width="100%" alt="A Unitree G1 runs onto a platform, jumps across a gap to a second platform, and runs off."></a><br>
+      <strong>Gap jump</strong> · 40 cm gap
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://supervisualmimic.github.io/#hardware"><img src="docs/media/hardware-step.gif" width="100%" alt="A Unitree G1 runs up to a box, steps onto it with one foot, and continues down the far side."></a><br>
+      <strong>Box step</strong> · 38.1 cm box
+    </td>
+    <td align="center" width="50%">
+      <a href="https://supervisualmimic.github.io/#hardware"><img src="docs/media/hardware-climb.gif" width="100%" alt="A Unitree G1 walks up to a box, climbs onto it using its hands, stands up, and steps down the far side."></a><br>
+      <strong>Box climb</strong> · 50.8 cm box
+    </td>
+  </tr>
+</table>
+
+We plan to release our setup for hardware deployment very soon. Please stay tuned!
 
 ## Acknowledgments
 
